@@ -1,0 +1,49 @@
+{
+  "name": "@dikzz/baileys",
+  "version": "1.1.1",
+  "description": "A simple configuration baileys. created by dikz",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./creds": "./src/creds.js",
+    "./socket": "./src/socket.js",
+    "./auth": "./src/session.js",
+    "./connection": "./src/connection.js",
+    "./message": "./src/message.js"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "wabot",
+    "baileys",
+    "nodejs",
+    "dikzz"
+  ],
+  "author": "DikzProject",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dikzzproject/baileys.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dikzzproject/baileys/issues"
+  },
+  "homepage": "https://github.com/dikzzproject/baileys#readme",
+  "dependencies": {
+    "baileys": "^7.2.1",
+    "node-cache": "^5.1.2",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
